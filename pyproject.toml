@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maven-plasma-classifier"
+version = "0.1.0"
+description = "Inference utilities for MAVEN plasma-region classification from ion energy spectra."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.23",
+  "scipy>=1.9",
+  "matplotlib>=3.6",
+  "torch>=2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

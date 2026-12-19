@@ -1,0 +1,28 @@
+{
+  "architecture": "cnn2d",
+  "input_shape": [50, 48],
+  "num_classes": 3,
+  "class_mapping": {
+    "0": "SW",
+    "1": "MSH",
+    "2": "MSP"
+  },
+  "model": {
+    "channels": [16, 32, 64],
+    "blocks_per_stage": 2,
+    "kernel_size": 3,
+    "norm": "batch",
+    "act": "relu",
+    "dropout": 0.1,
+    "use_intermediate_pool": false,
+    "pool_kernel": [2, 2]
+  },
+  "preprocessing": {
+    "clip_lower": 10000.0,
+    "clip_upper": 10000000.0,
+    "transform": "log10",
+    "window": 50,
+    "stride": 1,
+    "max_gap_sec": 40.0
+  }
+}

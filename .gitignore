@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.cache/
+.matplotlib_cache/
+precomputed_region_lists/
+.DS_Store

@@ -1,0 +1,8 @@
+mlp          params=   46595 input=(2, 48) logits=(2, 3)
+cnn2d        params=  120819 input=(2, 50, 48) logits=(2, 3)
+mlp_window50 params=  648707 input=(2, 50, 48) logits=(2, 3)
+    ERROR: auth.munge: Failed to encode MUNGE. Socket communication error
+    ERROR: auth.munge: Failed to encode MUNGE. Socket communication error
+    ERROR: auth.munge: Failed to encode MUNGE. Socket communication error
+    ERROR: auth.munge: Failed to encode MUNGE. Socket communication error
+    ERROR: auth.munge: Failed to encode MUNGE. Socket communication error
